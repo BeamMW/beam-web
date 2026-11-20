@@ -197,11 +197,6 @@ export const exchangesBuy = [
     link: "https://app.uniswap.org/swap?outputCurrency=0xE5AcBB03D73267c03349c76EaD672Ee4d941F499&inputCurrency=ETH",
   },
   {
-    title: "NonKYC",
-    image: "exchanges/nonkyc",
-    link: "https://nonkyc.io/market/BEAM_USDT",
-  },
-  {
     title: "Nonlogs",
     image: "exchanges/nonlogs",
     link: "https://nonlogs.io/trade/BEAM-USDT",
