@@ -192,11 +192,6 @@ export const miningSoftware = [
 
 export const exchangesBuy = [
   {
-    title: "MEXC",
-    image: "exchanges/mexc",
-    link: "https://www.mexc.com/exchange/BEAM_USDT?_from=market",
-  },
-  {
     title: "Uniswap",
     image: "exchanges/uniswap",
     link: "https://app.uniswap.org/swap?outputCurrency=0xE5AcBB03D73267c03349c76EaD672Ee4d941F499&inputCurrency=ETH",
