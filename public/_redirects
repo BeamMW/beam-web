@@ -26,4 +26,7 @@
 /beam-accepted-here           /                               302
 /beampedia                    /docs/beampedia                 301
 
+/docs/ecosystem/overview/governance        /docs/ecosystem        301
+/:lang/docs/ecosystem/overview/governance  /:lang/docs/ecosystem  301
+
 /*  /404.html  404
