@@ -220,10 +220,6 @@
   <priority>0.64</priority>
 </url>
 <url>
-  <loc>https://beam.mw/docs/ecosystem/overview/governance/</loc>
-  <priority>0.64</priority>
-</url>
-<url>
   <loc>https://beam.mw/docs/ecosystem/overview/technical-bip-template/</loc>
   <priority>0.64</priority>
 </url>
@@ -901,38 +897,6 @@
 </url>
 <url>
   <loc>https://beam.mw/zh/docs/ecosystem/overview/general-bip-template/</loc>
-  <priority>0.51</priority>
-</url>
-<url>
-  <loc>https://beam.mw/ar/docs/ecosystem/overview/governance/</loc>
-  <priority>0.51</priority>
-</url>
-<url>
-  <loc>https://beam.mw/de/docs/ecosystem/overview/governance/</loc>
-  <priority>0.51</priority>
-</url>
-<url>
-  <loc>https://beam.mw/es/docs/ecosystem/overview/governance/</loc>
-  <priority>0.51</priority>
-</url>
-<url>
-  <loc>https://beam.mw/fr/docs/ecosystem/overview/governance/</loc>
-  <priority>0.51</priority>
-</url>
-<url>
-  <loc>https://beam.mw/he/docs/ecosystem/overview/governance/</loc>
-  <priority>0.51</priority>
-</url>
-<url>
-  <loc>https://beam.mw/jp/docs/ecosystem/overview/governance/</loc>
-  <priority>0.51</priority>
-</url>
-<url>
-  <loc>https://beam.mw/ru/docs/ecosystem/overview/governance/</loc>
-  <priority>0.51</priority>
-</url>
-<url>
-  <loc>https://beam.mw/zh/docs/ecosystem/overview/governance/</loc>
   <priority>0.51</priority>
 </url>
 <url>
