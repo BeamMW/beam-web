@@ -201,6 +201,11 @@ export const exchangesBuy = [
     image: "exchanges/nonlogs",
     link: "https://nonlogs.io/trade/BEAM-USDT",
   },
+  {
+    title: "MintMe",
+    image: "exchanges/mintme",
+    link: "https://www.mintme.com/token/WBEAM/ETH/trade",
+  },
 ];
 
 export const instantExchangesBuy = [
